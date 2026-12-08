@@ -1,0 +1,20 @@
+{
+  "name": "sheafpipeline",
+  "package": "sheafpipeline",
+  "version": "1.0.0",
+  "title": "مكتبة sheafpipeline للغة APL",
+  "description": "مكتبة sheafpipeline للغة APL. كلمات عربية للغة APL تلف حزمة sheafpipeline.",
+  "entry": "sheafpipeline_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sheafpipeline"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sheafpipeline"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sheafpipeline"
+}
